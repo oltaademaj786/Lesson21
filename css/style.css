@@ -1,0 +1,42 @@
+/* sintaksa */
+/* @media(kushti){
+    funksioni
+} */
+
+/* @media(min-width:600px){
+    body{
+        background-color: #00014w;
+        color: white;
+    }
+} */
+
+@media all and (max-width: 600px){
+    body{
+        background-color: #00014e;
+        color: white;
+    }
+}
+
+h1{
+    border: 2px solid black;
+    padding: 20px;
+}
+
+/* portrait */
+@media all and (orientation: landscape){
+    h1{
+        font-size: 80px;
+    }
+}
+
+@media(min-width:600px) and (max-width:900px){
+    img{
+        display: none;
+    }
+}
+
+@media(min-width:600px){
+    p{
+        column-count: 2;
+    }
+}
